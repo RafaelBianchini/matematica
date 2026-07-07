@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo Verdadeiro ou Falso</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div id="jogo">
+            <div id="timer">10s</div>
+            <div id="pergunta-container">
+                <p id="pergunta">Carregando pergunta...</p>
+            </div>
+            <div class="botoes-container">
+                <button id="btn-verdadeiro" class="btn btn-v">Verdadeiro</button>
+                <button id="btn-falso" class="btn btn-f">Falso</button>
+            </div>
+        </div>
+
+        <div id="fim-jogo" class="escondido">
+            <h2>Fim de Jogo!</h2>
+            <p id="resultado">Você acertou 0 de 5 perguntas.</p>
+            <button id="btn-reiniciar" class="btn">Jogar Novamente</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

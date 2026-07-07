@@ -188,6 +188,9 @@ function finalizarJogo() {
     elementoJogo.classList.add("escondido");
     elementoFimJogo.classList.remove("escondido");
     elementoResultado.textContent = `Você acertou ${pontuacao} de ${LIMITE_PERGUNTAS} perguntas.`;
+    if (pontuacao >= 3) {
+        confetti(); // Isso faz os confetes explodirem na tela!
+    }
 }
 
 // Ouvintes de clique para os botões do jogo
